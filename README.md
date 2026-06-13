@@ -46,8 +46,8 @@ Não precisa instalar nada nem usar servidor.
 ## Demonstração online
 
 - Perfil: [https://github.com/Lauebs](https://github.com/Lauebs)
-- Repositório: [https://github.com/Lauebs/agro-sustentavel](https://github.com/Lauebs/agro-sustentavel)
-- Site: [https://lauebs.github.io/agro-sustentavel/](https://lauebs.github.io/agro-sustentavel/)
+- Repositório: [https://github.com/Lauebs/futuro-do-agronegocio-agrinho-2026](https://github.com/Lauebs/futuro-do-agronegocio-agrinho-2026)
+- Site: [https://lauebs.github.io/futuro-do-agronegocio-agrinho-2026/](https://lauebs.github.io/futuro-do-agronegocio-agrinho-2026/)
 
 ## Estrutura
 
@@ -75,10 +75,10 @@ Não precisa instalar nada nem usar servidor.
 
 | Item | Status |
 |------|--------|
-| Repositório `agro-sustentavel` em `@Lauebs` | criar e publicar |
+| Repositório `futuro-do-agronegocio-agrinho-2026` | publicado |
 | Topic `agrinho` | adicionar nos topics |
-| GitHub Pages | branch `main`, pasta `/ (root)` |
-| Entrega Alura | após publicar |
+| GitHub Pages | [site online](https://lauebs.github.io/futuro-do-agronegocio-agrinho-2026/) |
+| Entrega Alura | após conferir |
 
 ## Licença e créditos
 
