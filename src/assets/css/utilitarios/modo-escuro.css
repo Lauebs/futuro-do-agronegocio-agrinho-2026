@@ -1,0 +1,332 @@
+/* Modo escuro Laura — noite no campo (terroso + âmbar, distinto do outro projeto). */
+
+body.modo-escuro {
+  --noite-fundo: #1a1612;
+  --noite-secao: #211b16;
+  --noite-secao-alt: #2a221b;
+  --noite-superficie: #322820;
+  --noite-superficie-clara: #3d3228;
+  --noite-texto: #f5efe6;
+  --noite-texto-suave: #c8b9a8;
+  --noite-destaque: #e8b86d;
+  --noite-acento: #d4845a;
+  --noite-borda: rgba(232, 184, 109, 0.22);
+  --noite-botao: #a65d32;
+  --noite-botao-hover: #c47242;
+  background: var(--noite-fundo) !important;
+  color: var(--noite-texto) !important;
+}
+
+body.modo-escuro .cabecalho-site {
+  background: linear-gradient(180deg, #1a1410 0%, #14100d 100%) !important;
+  border-bottom: 1px solid var(--noite-borda) !important;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.28);
+}
+
+body.modo-escuro .rodape-site {
+  background: #14100d !important;
+}
+
+body.modo-escuro .marca-site {
+  color: inherit !important;
+}
+
+body.modo-escuro .link-menu,
+body.modo-escuro .marca-rodape,
+body.modo-escuro .bloco-rodape a,
+body.modo-escuro .bloco-rodape p {
+  color: var(--noite-texto-suave) !important;
+}
+
+body.modo-escuro .link-menu {
+  background: transparent !important;
+}
+
+body.modo-escuro .link-menu:hover,
+body.modo-escuro .link-menu:focus-visible,
+body.modo-escuro .botao-menu-mobile:hover,
+body.modo-escuro .botao-menu-mobile:focus-visible {
+  background: rgba(232, 184, 109, 0.14) !important;
+  color: var(--noite-destaque) !important;
+}
+
+body.modo-escuro .botao-menu-mobile {
+  color: var(--noite-texto) !important;
+  border-color: var(--noite-borda) !important;
+}
+
+@media (max-width: 760px) {
+  body.modo-escuro .lista-menu {
+    background: var(--noite-superficie) !important;
+    border: 1px solid var(--noite-borda) !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35) !important;
+  }
+
+  body.modo-escuro .link-menu {
+    width: 100%;
+    text-align: left;
+    padding: 0.65rem 0.85rem !important;
+    border-radius: 10px !important;
+  }
+
+  body.modo-escuro .link-menu:hover,
+  body.modo-escuro .link-menu:focus-visible {
+    background: rgba(232, 184, 109, 0.12) !important;
+  }
+}
+
+body.modo-escuro .hero-principal,
+body.modo-escuro .conteudo-principal {
+  background: var(--noite-fundo) !important;
+}
+
+body.modo-escuro .secao-compromisso,
+body.modo-escuro .secao-agricultura-familiar,
+body.modo-escuro .secao-pilares-futuro,
+body.modo-escuro .secao-pesquisa-praticas,
+body.modo-escuro .secao-convite-futuro {
+  background: var(--noite-secao) !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+body.modo-escuro .secao-producao-consciente,
+body.modo-escuro .secao-beneficios-sustentavel {
+  background: var(--noite-secao-alt) !important;
+  background-image: none !important;
+}
+
+body.modo-escuro .secao-solucoes-energeticas {
+  background: #251e18 !important;
+  background-image: none !important;
+}
+
+body.modo-escuro .hero-conteudo {
+  color: var(--noite-texto) !important;
+}
+
+body.modo-escuro .subtitulo-hero {
+  color: var(--noite-texto-suave) !important;
+}
+
+body.modo-escuro .titulo-producao-consciente {
+  color: var(--noite-destaque) !important;
+}
+
+body.modo-escuro .subtitulo-producao-consciente,
+body.modo-escuro .bloco-texto-producao p {
+  color: var(--noite-texto-suave) !important;
+}
+
+body.modo-escuro .rotulo-convite-futuro {
+  color: var(--noite-acento) !important;
+}
+
+body.modo-escuro .bloco-texto-producao {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+body.modo-escuro h1,
+body.modo-escuro h2,
+body.modo-escuro h3,
+body.modo-escuro h4,
+body.modo-escuro p,
+body.modo-escuro li,
+body.modo-escuro span,
+body.modo-escuro figcaption {
+  color: var(--noite-texto) !important;
+}
+
+body.modo-escuro strong {
+  color: var(--noite-destaque) !important;
+}
+
+body.modo-escuro .titulo-secao,
+body.modo-escuro .titulo-hero,
+body.modo-escuro .titulo-beneficios-sustentavel,
+body.modo-escuro .titulo-convite-futuro {
+  color: var(--noite-destaque) !important;
+}
+
+body.modo-escuro .descricao-hero,
+body.modo-escuro .descricao-hero strong,
+body.modo-escuro .intro-beneficios-sustentavel,
+body.modo-escuro .descricao-convite-futuro {
+  color: var(--noite-texto-suave) !important;
+}
+
+body.modo-escuro .painel-compromisso,
+body.modo-escuro .cartao-acao-compromisso,
+body.modo-escuro .cartao-info,
+body.modo-escuro .cartao-agricultura,
+body.modo-escuro .painel-pilares-futuro,
+body.modo-escuro .painel-solucoes-energeticas,
+body.modo-escuro .painel-abas-beneficios,
+body.modo-escuro .conteudo-aba-beneficio,
+body.modo-escuro .bloco-texto-pesquisa,
+body.modo-escuro .cartao-conteudo {
+  background: var(--noite-superficie) !important;
+  border: 1px solid var(--noite-borda) !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22) !important;
+}
+
+body.modo-escuro .cartao-info h3,
+body.modo-escuro .titulo-aba-beneficio,
+body.modo-escuro .subtitulo-producao-consciente {
+  color: var(--noite-acento) !important;
+}
+
+body.modo-escuro .cartao-info p,
+body.modo-escuro .cartao-acao-compromisso p,
+body.modo-escuro .resumo-aba-beneficio {
+  color: var(--noite-texto-suave) !important;
+}
+
+body.modo-escuro .aba-beneficio {
+  background: var(--noite-superficie-clara) !important;
+  color: var(--noite-texto) !important;
+  border-color: var(--noite-borda) !important;
+}
+
+body.modo-escuro .aba-beneficio--ativa,
+body.modo-escuro .aba-beneficio[aria-selected="true"] {
+  background: var(--noite-botao) !important;
+  color: #ffffff !important;
+  border-color: var(--noite-botao) !important;
+}
+
+body.modo-escuro .botao-hero,
+body.modo-escuro .botao-participar-pesquisa,
+body.modo-escuro .link-convite-futuro,
+body.modo-escuro .botao-carrossel,
+body.modo-escuro .botao-topo {
+  background: var(--noite-botao) !important;
+  color: #ffffff !important;
+  border: 1px solid transparent !important;
+}
+
+body.modo-escuro .botao-hero:hover,
+body.modo-escuro .botao-participar-pesquisa:hover,
+body.modo-escuro .botao-carrossel:hover,
+body.modo-escuro .botao-topo:hover,
+body.modo-escuro .botao-hero:focus-visible,
+body.modo-escuro .botao-participar-pesquisa:focus-visible,
+body.modo-escuro .botao-carrossel:focus-visible,
+body.modo-escuro .botao-topo:focus-visible {
+  background: var(--noite-botao-hover) !important;
+  color: #ffffff !important;
+}
+
+body.modo-escuro .tag-tema {
+  background: rgba(166, 93, 50, 0.2) !important;
+  color: var(--noite-destaque) !important;
+  border: 1px solid var(--noite-borda) !important;
+}
+
+body.modo-escuro .miniatura-compromisso {
+  border-color: var(--noite-borda) !important;
+}
+
+body.modo-escuro .miniatura-compromisso.ativa {
+  border-color: var(--noite-destaque) !important;
+}
+
+body.modo-escuro .indicadores-slide button,
+body.modo-escuro .indicador-slide {
+  background: var(--noite-superficie-clara) !important;
+  border-color: var(--noite-borda) !important;
+}
+
+body.modo-escuro .indicadores-slide button.ativo,
+body.modo-escuro .indicador-slide.ativo {
+  background: var(--noite-destaque) !important;
+}
+
+body.modo-escuro img {
+  opacity: 0.93;
+  border-color: var(--noite-borda) !important;
+}
+
+body.modo-escuro .logo-projeto,
+body.modo-escuro .menu-acessibilidade img {
+  opacity: 1;
+  border: none !important;
+}
+
+body.modo-escuro .botao-img-acessibilidade,
+body.modo-escuro .opcoes-acessibilidade button {
+  background: linear-gradient(165deg, var(--azul-acessibilidade) 0%, var(--azul-acessibilidade-escuro) 100%) !important;
+  border-color: rgba(255, 255, 255, 0.55) !important;
+}
+
+body.modo-escuro #alternar-modo-escuro[aria-pressed="true"] {
+  background: linear-gradient(165deg, #d4944a 0%, #a66b28 100%) !important;
+}
+
+body.modo-escuro .assinatura-rodape,
+body.modo-escuro .tecnologias-rodape {
+  color: var(--noite-texto-suave) !important;
+}
+
+body.modo-escuro .bloco-imagem-compromisso {
+  background: var(--noite-superficie-clara) !important;
+  border-color: var(--noite-borda) !important;
+}
+
+body.modo-escuro .cartao-acao-compromisso {
+  border-top-color: var(--noite-borda) !important;
+}
+
+body.modo-escuro .painel-compromisso,
+body.modo-escuro .bloco-texto-pesquisa {
+  border-color: rgba(212, 132, 90, 0.35) !important;
+}
+
+body.modo-escuro .pagina-atribuicoes {
+  background: var(--noite-fundo) !important;
+}
+
+body.modo-escuro .titulo-atribuicoes {
+  color: var(--noite-destaque) !important;
+}
+
+body.modo-escuro .intro-atribuicoes,
+body.modo-escuro .rodape-atribuicoes {
+  color: var(--noite-texto-suave) !important;
+}
+
+body.modo-escuro .item-atribuicao {
+  border-top-color: var(--noite-borda) !important;
+}
+
+body.modo-escuro .item-atribuicao:first-of-type {
+  border-top-color: var(--noite-acento) !important;
+}
+
+body.modo-escuro .item-atribuicao h2 {
+  color: var(--noite-destaque) !important;
+}
+
+body.modo-escuro .item-atribuicao p,
+body.modo-escuro .item-atribuicao li {
+  color: var(--noite-texto-suave) !important;
+}
+
+body.modo-escuro .acao-voltar-atribuicoes {
+  border-top-color: var(--noite-borda) !important;
+}
+
+body.modo-escuro .link-externo {
+  color: var(--noite-destaque) !important;
+}
+
+body.modo-escuro .link-externo:hover,
+body.modo-escuro .link-externo:focus-visible {
+  color: #f5d08a !important;
+}
+
+body.modo-escuro .item-atribuicao code {
+  color: var(--noite-texto) !important;
+}

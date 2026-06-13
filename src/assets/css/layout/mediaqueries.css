@@ -1,0 +1,269 @@
+@media (max-width: 980px) {
+  .conteudo-principal {
+    padding-block: 0.85rem 1.6rem;
+  }
+
+  .cartao-info p,
+  .cartao-acao-compromisso p,
+  .coluna-texto p,
+  .bloco-simples p,
+  .texto-intro-agricultura-familiar,
+  .painel-pilares-futuro p,
+  .painel-solucoes-energeticas p,
+  .bloco-texto-producao p,
+  .resumo-aba-beneficio,
+  .bloco-texto-pesquisa p {
+    text-align: left;
+    text-justify: auto;
+  }
+
+  .secao {
+    margin-bottom: 1.45rem;
+  }
+
+  .hero-grade {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .bloco-destaque {
+    grid-template-columns: 1fr;
+  }
+
+  .carrossel-banner {
+    min-height: 280px;
+  }
+
+  .grade-cards-conteudo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .conteudo-rodape {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .conteudo-convite-futuro {
+    min-height: 230px;
+  }
+
+  .grade-compromisso,
+  .grade-agricultura-familiar,
+  .grade-pilares-futuro,
+  .grade-solucoes-energeticas,
+  .grade-pesquisa-praticas,
+  .grade-producao-consciente {
+    grid-template-columns: 1fr;
+  }
+
+  .bloco-imagem-compromisso {
+    height: clamp(379px, 59vw, 474px);
+    min-height: 379px;
+    max-height: 474px;
+  }
+
+  .miniatura-compromisso {
+    min-height: 88px;
+  }
+
+  .imagem-pilares-futuro img,
+  .imagem-solucoes-energeticas img {
+    min-height: 300px;
+  }
+
+  .lista-abas-beneficios {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .aba-beneficio {
+    width: 100%;
+    text-align: center;
+  }
+
+  .conteudo-aba-beneficio {
+    padding: 0.95rem 0.85rem;
+  }
+
+  .bloco-imagem-pesquisa img {
+    min-height: 260px;
+    max-height: 300px;
+  }
+
+  .bloco-imagem-producao img {
+    min-height: 290px;
+  }
+}
+
+@media (max-width: 760px) {
+  .conteudo-principal {
+    padding-block: 0.75rem 1.2rem;
+  }
+
+  .secao {
+    margin-bottom: 1.15rem;
+  }
+
+  .botao-menu-mobile {
+    display: inline-block;
+  }
+
+  .lista-menu {
+    position: absolute;
+    left: 1rem;
+    right: 1rem;
+    top: 64px;
+    background: var(--verde-principal);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    padding: 0.6rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    box-shadow: 0 10px 24px rgba(8, 30, 14, 0.28);
+  }
+
+  .link-menu {
+    width: 100%;
+    text-align: left;
+    padding: 0.65rem 0.85rem;
+    border-radius: 10px;
+  }
+
+  .lista-menu.menu-fechado {
+    display: none;
+  }
+
+  .grade-cards-conteudo {
+    grid-template-columns: 1fr;
+  }
+
+  .conteudo-rodape {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .marca-rodape {
+    justify-self: center;
+  }
+
+  .logo-projeto {
+    width: 36px;
+    height: 36px;
+  }
+
+  .botao-topo {
+    right: 0.5rem;
+    width: 38px;
+    height: 38px;
+    font-size: 1.08rem;
+    bottom: 0.65rem;
+  }
+
+  .menu-acessibilidade {
+    top: calc(var(--altura-cabecalho) + 1.5rem);
+    right: 0;
+    padding-right: 6px;
+  }
+
+  .botao-img-acessibilidade img {
+    width: 144px;
+  }
+
+  .opcoes-acessibilidade {
+    width: 144px;
+  }
+
+  .opcoes-acessibilidade button img {
+    width: 39px;
+  }
+
+  .secao-convite-futuro {
+    padding-block: 1rem;
+  }
+
+  .conteudo-convite-futuro {
+    min-height: 200px;
+  }
+
+  .titulo-convite-futuro {
+    max-width: 100%;
+  }
+
+  .descricao-convite-futuro {
+    margin-bottom: 0.75rem;
+  }
+
+  .painel-compromisso,
+  .painel-pilares-futuro,
+  .painel-solucoes-energeticas {
+    padding: 0.85rem;
+  }
+
+  .bloco-imagem-compromisso {
+    height: clamp(333px, 73vw, 403px);
+    min-height: 333px;
+    max-height: 403px;
+  }
+
+  .miniatura-compromisso {
+    min-height: 80px;
+  }
+
+  .galeria-acoes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .painel-pilares-futuro h2 {
+    margin-bottom: 0.35rem;
+  }
+
+  .painel-pilares-futuro ul {
+    margin: 0.2rem 0 0.5rem;
+  }
+
+  .painel-solucoes-energeticas h2 {
+    margin-bottom: 0.42rem;
+  }
+
+  .painel-solucoes-energeticas h3 {
+    margin-bottom: 0.35rem;
+  }
+
+  .secao-beneficios-sustentavel {
+    padding-block: 1.15rem;
+  }
+
+  .titulo-beneficios-sustentavel {
+    margin-bottom: 0.75rem;
+  }
+
+  .intro-beneficios-sustentavel {
+    margin-bottom: 0.85rem;
+  }
+
+  .painel-abas-beneficios {
+    padding: 0.85rem;
+  }
+
+  .secao-pesquisa-praticas {
+    padding-block: 1.1rem;
+  }
+
+  .bloco-texto-pesquisa {
+    padding: 0.85rem;
+  }
+
+  .bloco-texto-pesquisa h2 {
+    font-size: clamp(1.7rem, 1.55rem + 0.8vw, 2.2rem);
+  }
+
+  .bloco-texto-pesquisa p {
+    font-size: clamp(1.02rem, 0.96rem + 0.3vw, 1.2rem);
+    line-height: 1.5;
+  }
+
+  .bloco-imagem-pesquisa img {
+    min-height: 220px;
+    max-height: 250px;
+  }
+}

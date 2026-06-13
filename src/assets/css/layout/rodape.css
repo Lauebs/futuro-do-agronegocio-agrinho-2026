@@ -1,0 +1,89 @@
+.rodape-site {
+  background: var(--verde-escuro);
+  color: var(--texto-claro);
+  padding: 1rem 0 0.75rem;
+}
+
+.conteudo-rodape {
+  display: grid;
+  grid-template-columns: auto 1.35fr 1fr;
+  gap: 0.8rem 1.15rem;
+  align-items: center;
+}
+
+.marca-rodape {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  text-decoration: none;
+}
+
+.bloco-rodape h3 {
+  margin: 0 0 0.3rem;
+  font-size: clamp(1.05rem, 1rem + 0.2vw, 1.2rem);
+  line-height: 1.2;
+}
+
+.bloco-rodape p,
+.bloco-rodape a {
+  margin: 0.12rem 0;
+  color: #ffffff;
+  font-size: clamp(1.02rem, 0.98rem + 0.16vw, 1.12rem);
+  line-height: 1.35;
+}
+
+.bloco-github a {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.bloco-github a:hover,
+.bloco-github a:focus-visible {
+  text-decoration: underline;
+  outline: none;
+}
+
+.assinatura-rodape,
+.tecnologias-rodape {
+  margin: 0.5rem 0 0;
+  text-align: center;
+  font-size: clamp(0.95rem, 0.9rem + 0.12vw, 1.02rem);
+}
+
+.tecnologias-rodape {
+  margin-top: 0.2rem;
+  opacity: 0.92;
+}
+
+.tecnologias-rodape a {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.tecnologias-rodape a:hover,
+.tecnologias-rodape a:focus-visible {
+  opacity: 0.9;
+  outline: none;
+}
+
+.botao-topo {
+  border: 1px solid var(--verde-principal);
+  background: var(--verde-principal);
+  color: var(--texto-claro);
+  border-radius: 999px;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.28rem;
+  line-height: 1;
+  cursor: pointer;
+  position: fixed;
+  right: 1rem;
+  z-index: 1002;
+  bottom: 1rem;
+}

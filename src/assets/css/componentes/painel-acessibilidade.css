@@ -1,0 +1,117 @@
+/* Menu flutuante de acessibilidade — azul universal de acessibilidade. */
+
+.atalho-conteudo {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.atalho-conteudo:focus {
+  position: fixed;
+  left: 0.75rem;
+  top: 0.75rem;
+  z-index: calc(var(--camada-menu-acessibilidade) + 1);
+  width: auto;
+  height: auto;
+  padding: 0.6rem 0.95rem;
+  overflow: visible;
+  background: var(--azul-acessibilidade);
+  color: var(--texto-claro);
+  font-weight: 700;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 40, 80, 0.28);
+}
+
+.menu-acessibilidade {
+  position: fixed;
+  top: calc(var(--altura-cabecalho) + 2rem);
+  right: 0;
+  z-index: var(--camada-menu-acessibilidade);
+  font-size: 16px;
+  padding-right: 8px;
+  max-width: calc(100vw - 8px);
+}
+
+.botao-img-acessibilidade,
+.opcoes-acessibilidade button {
+  display: block;
+  padding: 0;
+  border: 2px solid rgba(255, 255, 255, 0.72);
+  border-radius: 12px;
+  background: linear-gradient(165deg, var(--azul-acessibilidade) 0%, var(--azul-acessibilidade-escuro) 100%);
+  cursor: pointer;
+  line-height: 0;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 55, 110, 0.28);
+  transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.botao-img-acessibilidade:hover,
+.opcoes-acessibilidade button:hover,
+.botao-img-acessibilidade:focus-visible,
+.opcoes-acessibilidade button:focus-visible {
+  background: linear-gradient(165deg, var(--azul-acessibilidade-hover) 0%, var(--azul-acessibilidade) 100%);
+  outline: none;
+  box-shadow: 0 6px 18px rgba(0, 80, 160, 0.32);
+}
+
+.botao-img-acessibilidade:focus-visible,
+.opcoes-acessibilidade button:focus-visible {
+  outline: 3px solid #b3ddff;
+  outline-offset: 2px;
+}
+
+.botao-img-acessibilidade {
+  transition: transform 0.3s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rotacao-botao {
+  transform: rotate(-90deg);
+  transform-origin: bottom right;
+}
+
+.opcoes-acessibilidade {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  width: 176px;
+  margin-inline-start: auto;
+}
+
+.apresenta-lista {
+  display: none;
+}
+
+.menu-acessibilidade img {
+  display: block;
+  width: auto;
+  max-width: none;
+  border-radius: 0;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.botao-img-acessibilidade img {
+  width: 176px;
+  height: auto;
+}
+
+.opcoes-acessibilidade button img {
+  width: 44px;
+  height: auto;
+}
+
+body.modo-escuro .menu-acessibilidade img {
+  opacity: 1;
+  filter: brightness(0) invert(1);
+}
+
+body.modo-escuro .botao-img-acessibilidade,
+body.modo-escuro .opcoes-acessibilidade button {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}

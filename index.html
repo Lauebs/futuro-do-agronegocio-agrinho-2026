@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agro Sustentável | Agrinho 2026</title>
+  <meta name="description" content="Projeto de programação para o Concurso Agrinho 2026, com foco em sustentabilidade, preservação e conservação ambiental.">
+  <meta name="author" content="Laura Brandalise Silva">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="./src/assets/images/logo-do-projeto.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./src/assets/images/logo-projeto.png">
+  <link rel="stylesheet" href="./src/assets/css/main.css">
+</head>
+<body>
+  <a class="atalho-conteudo" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <div id="acessibilidade" class="menu-acessibilidade">
+    <button
+      id="botao-acessibilidade"
+      class="botao-img-acessibilidade rotacao-botao"
+      type="button"
+      aria-expanded="false"
+      aria-controls="opcoes-acessibilidade"
+      aria-label="Abrir menu de acessibilidade"
+    >
+      <img src="./src/assets/images/icone-acessibilidade.png" alt="" width="352" height="86" decoding="async">
+    </button>
+    <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+      <button id="aumentar-fonte" type="button" aria-label="Aumentar tamanho da fonte">
+        <img src="./src/assets/images/icone-aumentar-fonte.png" alt="" width="88" height="85" decoding="async">
+      </button>
+      <button id="diminuir-fonte" type="button" aria-label="Diminuir tamanho da fonte">
+        <img src="./src/assets/images/icone-diminuir-fonte.png" alt="" width="88" height="83" decoding="async">
+      </button>
+      <button id="alternar-modo-escuro" type="button" aria-pressed="false" aria-label="Ativar modo escuro">
+        <img src="./src/assets/images/contraste.png" alt="" width="88" height="84" decoding="async">
+      </button>
+    </div>
+  </div>
+
+  <header class="cabecalho-site">
+    <nav id="menu-principal" class="container menu-navegacao" aria-label="Menu principal">
+      <a href="#inicio" class="marca-site" aria-label="Agro sustentável — voltar ao início">
+        <img
+          src="./src/assets/images/logo-projeto.png"
+          alt="Logo Agro Sustentável"
+          class="logo-projeto"
+          width="120"
+          height="120"
+          decoding="async"
+        >
+      </a>
+      <button id="botao-menu-mobile" class="botao-menu-mobile" aria-expanded="false" aria-controls="lista-menu">Menu</button>
+      <ul id="lista-menu" class="lista-menu">
+        <li><a href="#inicio" class="link-menu">Início</a></li>
+        <li><a href="#compromisso" class="link-menu">Compromisso</a></li>
+        <li><a href="#agricultura-familiar" class="link-menu">Agricultura familiar</a></li>
+        <li><a href="#producao-consciente" class="link-menu">Produção consciente</a></li>
+        <li><a href="#beneficios-sustentavel" class="link-menu">Benefícios</a></li>
+        <li><a href="#pesquisa-praticas" class="link-menu">Pesquisa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero-principal" data-categoria="preservacao">
+    <div class="container hero-grade">
+      <div class="hero-conteudo">
+        <h2 class="subtitulo-hero">Agro negócio em 2030</h2>
+        <h1 class="titulo-hero">Bem-vindo ao agro sustentável</h1>
+        <p class="descricao-hero">
+          Onde você entende como as <strong>energias renováveis</strong> e a <strong>produção consciente</strong>
+          impactam o nosso futuro.
+        </p>
+        <a href="#compromisso" class="botao-hero">Explorar conteúdos</a>
+      </div>
+      <div class="carrossel-banner" aria-label="Imagens marcantes do projeto">
+        <figure class="slide-banner ativo">
+          <img src="./src/assets/images/fotos/hero-plantacao.jpg" alt="Plantação organizada em área rural">
+          <figcaption>Produção com planejamento e responsabilidade ambiental.</figcaption>
+        </figure>
+        <figure class="slide-banner">
+          <img src="./src/assets/images/fotos/hero-biodiversidade.jpg" alt="Veado em floresta preservada">
+          <figcaption>Biodiversidade protegida para as futuras gerações.</figcaption>
+        </figure>
+        <figure class="slide-banner">
+          <img src="./src/assets/images/fotos/hero-campo-cidade.jpg" alt="Cidade com área verde ao amanhecer">
+          <figcaption>Campo e cidade em equilíbrio para um desenvolvimento sustentável.</figcaption>
+        </figure>
+        <div class="controles-carrossel">
+          <button id="botao-slide-anterior" class="botao-carrossel" aria-label="Slide anterior">‹</button>
+          <button id="botao-slide-proximo" class="botao-carrossel" aria-label="Próximo slide">›</button>
+        </div>
+        <div id="indicadores-slide" class="indicadores-slide" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <main id="conteudo-principal" class="container conteudo-principal">
+    <section id="compromisso" class="secao secao-compromisso">
+      <h2 class="titulo-secao titulo-compromisso">O nosso compromisso com as próximas gerações</h2>
+      <div class="grade-compromisso">
+        <article class="bloco-imagem-compromisso animar-entrada-esquerda">
+          <img id="imagem-principal-compromisso" class="imagem-compromisso" src="./src/assets/images/fotos/compromisso-plantio.jpg" alt="Pessoas plantando mudas">
+        </article>
+        <article class="painel-compromisso animar-entrada-direita">
+          <div class="lista-pilares">
+            <article class="cartao-info">
+              <h3>Meio Ambiente</h3>
+              <p>Garantir um futuro sustentável exige proteger o meio ambiente e conservar recursos naturais para as próximas gerações.</p>
+            </article>
+            <article class="cartao-info">
+              <h3>Justiça Social</h3>
+              <p>Nosso compromisso inclui preservar o patrimônio cultural e promover condições justas para que as comunidades rurais vivam com dignidade.</p>
+            </article>
+            <article class="cartao-info">
+              <h3>Economia Sustentável</h3>
+              <p>Ações presentes, como consumo consciente e educação, fortalecem uma economia responsável e resiliente para o futuro.</p>
+            </article>
+          </div>
+          <article class="cartao-acao-compromisso">
+            <p>
+              O compromisso com as próximas gerações envolve garantir um futuro sustentável, protegendo o meio ambiente,
+              preservando o patrimônio cultural e promovendo justiça social e econômica.
+            </p>
+          </article>
+          <div class="galeria-acoes" aria-label="Galeria de ações sustentáveis">
+            <button class="miniatura-compromisso ativa" data-imagem-grande="./src/assets/images/fotos/compromisso-plantio.jpg" data-alt-grande="Pessoas plantando mudas" aria-label="Exibir imagem de pessoas plantando mudas">
+              <img src="./src/assets/images/fotos/compromisso-plantio.jpg" alt="Pessoas plantando mudas">
+            </button>
+            <button class="miniatura-compromisso" data-imagem-grande="./src/assets/images/fotos/compromisso-reciclagem.jpg" data-alt-grande="Separação de resíduos recicláveis" aria-label="Exibir imagem de separação de resíduos">
+              <img src="./src/assets/images/fotos/compromisso-reciclagem.jpg" alt="Separação de resíduos recicláveis">
+            </button>
+            <button class="miniatura-compromisso" data-imagem-grande="./src/assets/images/fotos/compromisso-rega.jpg" data-alt-grande="Pessoa regando plantação com cuidado" aria-label="Exibir imagem de rega consciente">
+              <img src="./src/assets/images/fotos/compromisso-rega.jpg" alt="Pessoa regando plantação com cuidado">
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="agricultura-familiar" class="secao secao-agricultura-familiar">
+      <h2 class="titulo-secao titulo-agricultura-familiar">Agricultura familiar e sustentabilidade</h2>
+      <p class="texto-intro-agricultura-familiar">
+        A agricultura familiar tem papel essencial no equilíbrio entre produção e meio ambiente, fortalecendo a segurança alimentar,
+        a economia local e a conservação dos recursos naturais.
+      </p>
+      <div class="grade-agricultura-familiar">
+        <article class="cartao-agricultura">
+          <h3>Produção local responsável</h3>
+          <p>Com manejo mais próximo da realidade do território, famílias produtoras preservam o solo, reduzem desperdícios e valorizam a biodiversidade.</p>
+          <span class="tag-tema">Alimentos e consumo consciente</span>
+        </article>
+        <article class="cartao-agricultura">
+          <h3>Renda e permanência no campo</h3>
+          <p>A atividade familiar gera trabalho, melhora a renda e ajuda jovens e adultos a permanecerem no meio rural com dignidade e perspectiva.</p>
+          <span class="tag-tema">Trabalho e inclusão no campo</span>
+        </article>
+        <article class="cartao-agricultura">
+          <h3>Alimentos saudáveis para todos</h3>
+          <p>A diversidade produtiva da agricultura familiar amplia o acesso a alimentos de qualidade e aproxima consumidores de práticas mais conscientes.</p>
+          <span class="tag-tema">Saúde e alimentação</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="pilares-futuro" class="secao secao-pilares-futuro">
+      <div class="grade-pilares-futuro">
+        <article class="painel-pilares-futuro animar-entrada-esquerda">
+          <h2>Pilares do Compromisso com o Futuro:</h2>
+          <ul>
+            <li>Sustentabilidade Ambiental</li>
+            <li>Educação e Cultura</li>
+            <li>Desenvolvimento Sustentável</li>
+            <li>Responsabilidade Social</li>
+            <li>Gestão Ética</li>
+          </ul>
+          <p>
+            A responsabilidade é compartilhada entre governos, empresas e indivíduos, focando na construção de um legado
+            positivo e na preservação da vida a longo prazo.
+          </p>
+        </article>
+        <article class="imagem-pilares-futuro animar-entrada-direita">
+          <img src="./src/assets/images/fotos/pilares-tecnologia.jpg" alt="Pessoa segurando painel digital com tecnologia no agro">
+        </article>
+      </div>
+    </section>
+
+    <section id="producao-consciente" class="secao secao-producao-consciente">
+      <div class="grade-producao-consciente">
+        <article class="bloco-imagem-producao animar-entrada-esquerda">
+          <img src="./src/assets/images/fotos/producao-trator.jpg" alt="Trator aplicando tecnologia no campo">
+        </article>
+        <article class="bloco-texto-producao animar-entrada-direita">
+          <h2 class="titulo-secao titulo-producao-consciente">Entendendo o papel da produção consciente na agricultura</h2>
+          <h3 class="subtitulo-producao-consciente">Quais os benefícios das práticas agrícolas sustentáveis?</h3>
+          <p>
+            Práticas sustentáveis promovem a conservação do solo, melhoram a eficiência hídrica e fortalecem a biodiversidade.
+            Com isso, a produção rural se torna mais resiliente às mudanças climáticas e reduz custos com insumos ao longo do tempo.
+          </p>
+          <p>
+            Essas técnicas valorizam a propriedade, aumentam a produtividade de forma responsável e contribuem para uma cadeia
+            agrícola mais segura, competitiva e alinhada ao futuro.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="solucoes-energeticas" class="secao secao-solucoes-energeticas">
+      <div class="grade-solucoes-energeticas">
+        <article class="painel-solucoes-energeticas animar-entrada-esquerda">
+          <h2>Soluções energéticas inovadoras impulsionando a agricultura sustentável.</h2>
+          <h3>Energia sustentável para o sucesso na agricultura</h3>
+          <p>
+            A energia sustentável, com destaque para a <strong>solar fotovoltaica</strong>, tornou-se um pilar fundamental
+            para o sucesso e a competitividade na agricultura moderna.
+            A transição para fontes limpas permite a <strong>redução drástica dos custos operacionais</strong>,
+            <strong>aumento da eficiência produtiva</strong> e conformidade com práticas ambientais, sociais e de governança.
+          </p>
+        </article>
+        <article class="imagem-solucoes-energeticas animar-entrada-direita">
+          <img src="./src/assets/images/fotos/energia-solar.jpg" alt="Painel solar em área agrícola representando energia limpa no campo">
+        </article>
+      </div>
+    </section>
+
+    <section id="beneficios-sustentavel" class="secao secao-beneficios-sustentavel">
+      <div class="container conteudo-beneficios-sustentavel">
+        <h2 class="titulo-secao titulo-beneficios-sustentavel">Benefícios de uma agricultura sustentável</h2>
+        <p class="intro-beneficios-sustentavel">Explore os três eixos que mostram por que produzir com responsabilidade fortalece o campo hoje e amanhã.</p>
+
+        <div class="painel-abas-beneficios">
+          <div class="lista-abas-beneficios" role="tablist" aria-label="Eixos dos benefícios da agricultura sustentável">
+            <button type="button" class="aba-beneficio aba-beneficio--ativa" id="aba-beneficio-ambiental" role="tab" aria-selected="true" aria-controls="painel-beneficio-ambiental" data-aba="ambiental">Ambiental</button>
+            <button type="button" class="aba-beneficio" id="aba-beneficio-social" role="tab" aria-selected="false" aria-controls="painel-beneficio-social" data-aba="social" tabindex="-1">Social</button>
+            <button type="button" class="aba-beneficio" id="aba-beneficio-economico" role="tab" aria-selected="false" aria-controls="painel-beneficio-economico" data-aba="economico" tabindex="-1">Econômico</button>
+          </div>
+
+          <article id="painel-beneficio-ambiental" class="conteudo-aba-beneficio conteudo-aba-beneficio--visivel" role="tabpanel" aria-labelledby="aba-beneficio-ambiental" tabindex="0">
+            <h3 class="titulo-aba-beneficio">Benefícios ambientais</h3>
+            <p class="resumo-aba-beneficio">Práticas sustentáveis cuidam do solo, da água e da biodiversidade — base de um Agro Forte de longo prazo.</p>
+            <ul class="lista-beneficios-aba">
+              <li>Solo vivo e produtivo com rotação de culturas, adubação verde e menos compactação.</li>
+              <li>Uso consciente da água, proteção de nascentes e manejo eficiente da irrigação.</li>
+              <li>Mais biodiversidade no entorno rural e redução de emissões de gases de efeito estufa.</li>
+            </ul>
+          </article>
+
+          <article id="painel-beneficio-social" class="conteudo-aba-beneficio" role="tabpanel" aria-labelledby="aba-beneficio-social" tabindex="0" hidden>
+            <h3 class="titulo-aba-beneficio">Benefícios sociais</h3>
+            <p class="resumo-aba-beneficio">Agricultura sustentável melhora a vida de quem produz e de quem consome, com foco na dignidade no campo.</p>
+            <ul class="lista-beneficios-aba">
+              <li>Condições mais seguras de trabalho, com menos exposição a produtos agressivos ao meio ambiente.</li>
+              <li>Renda estável para famílias agricultoras e incentivo à permanência de jovens no meio rural.</li>
+              <li>Alimentos de qualidade e relação mais próxima entre produtor, comunidade e consumidor.</li>
+            </ul>
+          </article>
+
+          <article id="painel-beneficio-economico" class="conteudo-aba-beneficio" role="tabpanel" aria-labelledby="aba-beneficio-economico" tabindex="0" hidden>
+            <h3 class="titulo-aba-beneficio">Benefícios econômicos</h3>
+            <p class="resumo-aba-beneficio">Produzir com equilíbrio reduz desperdícios, protege a terra e abre espaço para mercados que valorizam responsabilidade.</p>
+            <ul class="lista-beneficios-aba">
+              <li>Menor dependência de insumos caros e economia com energia limpa, como a solar fotovoltaica.</li>
+              <li>Produtividade mais estável diante de secas, chuvas intensas e outras mudanças climáticas.</li>
+              <li>Acesso a mercados que exigem rastreabilidade, qualidade e práticas ambientais comprovadas.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pesquisa-praticas" class="secao secao-pesquisa-praticas">
+      <div class="grade-pesquisa-praticas">
+        <article class="bloco-texto-pesquisa animar-entrada-esquerda">
+          <h2>Queremos ouvir a sua experiência</h2>
+          <p>
+            Ao longo deste site, você viu como energias renováveis e produção consciente se conectam
+            com a agricultura familiar e com o futuro do campo. Para ir além da leitura, preparamos
+            um questionário curto sobre práticas sustentáveis no cotidiano — em casa, na comunidade
+            e na forma como produzimos e consumimos alimentos.
+          </p>
+          <p>
+            Pesquisas recentes mostram que a maioria dos brasileiros já adota algum hábito mais responsável,
+            como reciclar, economizar energia ou escolher produtos com menor impacto ambiental.
+            Suas respostas ajudam a entender como essas atitudes aparecem na vida real e o que ainda
+            pode ser fortalecido rumo a uma agronomia mais equilibrada até 2030.
+          </p>
+          <a id="botao-participar-pesquisa" class="botao-participar-pesquisa" href="https://forms.gle/1w1owTbSoPqWfDuFA" target="_blank" rel="noopener noreferrer">
+            Responder ao formulário
+          </a>
+        </article>
+        <article class="bloco-imagem-pesquisa animar-entrada-direita">
+          <img src="./src/assets/images/fotos/pesquisa-campo.jpg" alt="Pessoa analisando amostra de solo em área rural">
+        </article>
+      </div>
+    </section>
+
+    <section id="convite-futuro" class="secao secao-convite-futuro">
+      <div class="container conteudo-convite-futuro">
+        <p class="rotulo-convite-futuro">Agronomia Forte</p>
+        <h2 class="titulo-convite-futuro">Cada escolha no campo constrói o futuro que queremos</h2>
+        <p class="descricao-convite-futuro">
+          Cuidar do solo, preservar a água e valorizar quem trabalha na terra não é moda passageira —
+          é compromisso com as próximas gerações. Compartilhe o que aprendeu aqui e continue
+          refletindo sobre como produzir com equilíbrio entre produtividade, meio ambiente e dignidade no rural.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape-site">
+    <div class="container conteudo-rodape">
+      <a href="#inicio" class="marca-rodape" aria-label="Voltar ao início">
+        <img
+          src="./src/assets/images/logo-projeto.png"
+          alt="Logo Agro Sustentável"
+          class="logo-projeto logo-projeto--rodape"
+          width="96"
+          height="96"
+          decoding="async"
+        >
+      </a>
+
+      <div class="bloco-rodape bloco-contato">
+        <h3>Entre em contato:</h3>
+        <p>laura.brandalise.silva@escola.pr.gov.br</p>
+      </div>
+
+      <div class="bloco-rodape bloco-github">
+        <h3>GitHub da autora</h3>
+        <a href="https://github.com/Lauebs" target="_blank" rel="noopener noreferrer">@Lauebs</a>
+      </div>
+    </div>
+    <p class="assinatura-rodape">Desenvolvido por Laura Brandalise Silva</p>
+    <p class="tecnologias-rodape">Tecnologias: HTML5, CSS puro e JavaScript · <a href="atribuicoes.html">Créditos</a></p>
+  </footer>
+
+  <button id="botao-topo" class="botao-topo oculto" aria-label="Voltar ao início da página">↑</button>
+
+  <script src="./src/assets/js/script.js"></script>
+  <script src="./src/assets/js/preferencias-leitura.js"></script>
+</body>
+</html>

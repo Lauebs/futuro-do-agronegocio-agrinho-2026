@@ -1,0 +1,13 @@
+/* Entrada CSS: base, componentes, páginas e layout (mobile-first). */
+@import url("./base/reset.css");
+@import url("./base/global.css");
+@import url("./layout/cabecalho.css");
+@import url("./layout/rodape.css");
+@import url("./componentes/carrossel.css");
+@import url("./componentes/cards-conteudo.css");
+@import url("./componentes/convite-final.css");
+@import url("./componentes/painel-acessibilidade.css");
+@import url("./utilitarios/modo-escuro.css");
+@import url("./paginas/index-secoes.css");
+@import url("./paginas/atribuicoes.css");
+@import url("./layout/mediaqueries.css");

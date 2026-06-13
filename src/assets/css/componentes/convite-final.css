@@ -1,0 +1,73 @@
+.secao-convite-futuro {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  background: linear-gradient(180deg, #e8ffca 0%, #ddf5bb 55%, #d0eab0 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), inset 0 -10px 18px rgba(35, 72, 30, 0.09);
+  padding: 1.4rem var(--espaco-secao-horizontal);
+}
+
+@media (min-width: 981px) {
+  .secao-convite-futuro {
+    padding-left: calc(var(--espaco-secao-horizontal) + var(--folga-lateral-conteudo));
+    padding-right: calc(var(--espaco-secao-horizontal) + var(--folga-lateral-conteudo) + var(--reserva-menu-fechado));
+    transition: padding-right 0.2s ease;
+  }
+
+  body.menu-acesso-aberto .secao-convite-futuro {
+    padding-right: calc(var(--espaco-secao-horizontal) + var(--folga-lateral-conteudo));
+  }
+}
+
+.conteudo-convite-futuro {
+  max-width: 900px;
+  margin: 0 auto;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.rotulo-convite-futuro {
+  margin: 0 0 0.45rem;
+  color: #151f12;
+  font-weight: 800;
+  font-size: clamp(1.12rem, 1.02rem + 0.35vw, 1.35rem);
+}
+
+.titulo-convite-futuro {
+  margin: 0 0 0.55rem;
+  max-width: 16ch;
+  color: var(--texto-principal);
+  font-size: clamp(2.1rem, 1.85rem + 1.2vw, 3.4rem);
+  line-height: 1.12;
+  font-weight: 900;
+}
+
+.descricao-convite-futuro {
+  margin: 0;
+  max-width: 62ch;
+  color: #22311b;
+  font-size: clamp(1.02rem, 0.97rem + 0.2vw, 1.12rem);
+  line-height: 1.65;
+}
+
+.link-convite-futuro {
+  margin-top: auto;
+  align-self: center;
+  border: 1px solid var(--cor-acao-marrom);
+  border-radius: 10px;
+  background: var(--cor-acao-marrom);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: clamp(1.02rem, 0.98rem + 0.14vw, 1.1rem);
+  font-weight: 700;
+  padding: 0.6rem 1rem;
+}
+
+.link-convite-futuro:hover,
+.link-convite-futuro:focus-visible {
+  background: var(--cor-acao-marrom-hover);
+  outline: none;
+}
