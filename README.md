@@ -71,15 +71,5 @@ Não precisa instalar nada nem usar servidor.
     └── images/            (logo, icones, fotos)
 ```
 
-## Publicação (Agrinho 2026)
-
-| Item | Status |
-|------|--------|
-| Repositório `futuro-do-agronegocio-agrinho-2026` | publicado |
-| Topic `agrinho` | adicionar nos topics |
 | GitHub Pages | [site online](https://lauebs.github.io/futuro-do-agronegocio-agrinho-2026/) |
-| Entrega Alura | após conferir |
 
-## Licença e créditos
-
-Código sob **licença MIT** (2026, Laura Brandalise Silva). Detalhes de imagens, fontes e ferramentas em [`atribuicoes.html`](atribuicoes.html).
